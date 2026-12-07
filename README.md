@@ -14,14 +14,7 @@ Copy [PROMPT.md](PROMPT.md) and paste it into a Claude Code session. It asks for
 
 ## How it works
 
-```mermaid
-flowchart LR
-    S1[Session A] -- writes an entry --> J[(JOURNAL.md<br/>last week + this week)]
-    S2[Session B] -- writes an entry --> J
-    J -- loaded at start --> N[New session]
-    J -- every Sunday,<br/>older weeks --> A[(journal/<br/>archived weeks)]
-    A -. only with your approval .-> N
-```
+<p align="center"><img src="assets/how-it-works.svg" alt="How it works" width="900"></p>
 
 1. When a session finishes something relevant, it appends one line to `JOURNAL.md`.
 2. Every new session opened in that folder (or any worktree inside it) loads `JOURNAL.md` automatically.

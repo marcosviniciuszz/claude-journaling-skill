@@ -14,14 +14,7 @@ Copie o [PROMPT.md](PROMPT.md) e cole numa sessão do Claude Code. Ele pergunta 
 
 ## Como funciona
 
-```mermaid
-flowchart LR
-    S1[Sessão A] -- registra --> J[(DIARIO.md<br/>semana passada + atual)]
-    S2[Sessão B] -- registra --> J
-    J -- carregado no início --> N[Nova sessão]
-    J -- todo domingo,<br/>semanas antigas --> A[(diario/<br/>semanas arquivadas)]
-    A -. só com sua aprovação .-> N
-```
+<p align="center"><img src="../assets/how-it-works.pt-BR.svg" alt="Como funciona" width="900"></p>
 
 1. Quando uma sessão termina algo relevante, ela acrescenta uma linha no `DIARIO.md`.
 2. Toda sessão nova aberta na pasta (ou numa worktree dentro dela) carrega o `DIARIO.md` sozinha.
