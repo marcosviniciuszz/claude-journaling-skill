@@ -1,5 +1,7 @@
 # claude-journaling-skill
 
+🇺🇸 Read in English? [Click here](../README.md).
+
 Um diário compartilhado entre as sessões do Claude Code: cada sessão registra o que fez num único arquivo, e toda sessão nova já começa sabendo o que as outras fizeram.
 
 - Uma entrada curta por coisa relevante (PR, deploy, troca de env, diagnóstico, decisão), sem segredos.
@@ -20,7 +22,3 @@ Copie o [PROMPT.md](PROMPT.md) e cole numa sessão do Claude Code. Ele pergunta 
 2. Toda sessão nova aberta na pasta (ou numa worktree dentro dela) carrega o `DIARIO.md` sozinha.
 3. Todo domingo, as semanas mais antigas que a passada vão para `diario/<domingo>.md`, um arquivo por semana, nunca sobrescrito.
 4. As semanas arquivadas ficam fora do contexto. O Claude só lê alguma depois de te perguntar.
-
----
-
-🇺🇸 Read in English? [Click here](../README.md).

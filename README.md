@@ -1,5 +1,7 @@
 # claude-journaling-skill
 
+🇧🇷 Quer ver em PT-BR? [Leia aqui](pt-BR/README.md).
+
 A shared journal across your Claude Code sessions: each session writes down what it did in a single file, and every new session starts already knowing what the others did.
 
 - One short entry per relevant thing (PR, deploy, env change, diagnosis, decision), never secrets.
@@ -20,7 +22,3 @@ Copy [PROMPT.md](PROMPT.md) and paste it into a Claude Code session. It asks for
 2. Every new session opened in that folder (or any worktree inside it) loads `JOURNAL.md` automatically.
 3. Every Sunday, weeks older than last week move to `journal/<sunday>.md`, one file per week, never overwritten.
 4. Archived weeks stay out of the context. Claude only reads one after asking you first.
-
----
-
-🇧🇷 Quer ver em PT-BR? [Leia aqui](pt-BR/README.md).
