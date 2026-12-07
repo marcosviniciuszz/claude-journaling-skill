@@ -12,7 +12,7 @@ Sem comandos para decorar: é só instalar e o Claude passa a ter uma memória r
 
 ## Como usar
 
-Copie o [PROMPT.md](PROMPT.md) e cole numa sessão do Claude Code. Ele pergunta a pasta e o que mais precisar e instala tudo.
+Não precisa instalar nem configurar nada: é só copiar o [PROMPT.md](PROMPT.md) e colar numa sessão do Claude Code. Se o Claude precisar de algo (como a pasta a usar), ele pergunta.
 
 ## Como funciona
 

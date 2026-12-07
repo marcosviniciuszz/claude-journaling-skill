@@ -12,7 +12,7 @@ No commands to memorize: install it once and Claude gets a fast memory of what w
 
 ## How to use
 
-Copy [PROMPT.md](PROMPT.md) and paste it into a Claude Code session. It asks for the folder and anything else it needs, then installs everything.
+Nothing to install or configure: just copy [PROMPT.md](PROMPT.md) and paste it into a Claude Code session. If Claude needs anything (like which folder to use), it asks you.
 
 ## How it works
 
